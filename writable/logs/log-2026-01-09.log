@@ -1,0 +1,52 @@
+ERROR - 2026-01-09 11:55:00 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in F:\website-bumdes\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 F:\website-bumdes\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'db_bumdes', 3306, '', 0)
+#1 F:\website-bumdes\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 F:\website-bumdes\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 F:\website-bumdes\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 F:\website-bumdes\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 F:\website-bumdes\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 F:\website-bumdes\app\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll()
+#7 F:\website-bumdes\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#8 F:\website-bumdes\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 F:\website-bumdes\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 F:\website-bumdes\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 F:\website-bumdes\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 F:\website-bumdes\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 F:\website-bumdes\system\rewrite.php(44): require_once('F:\\website-bumd...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in F:\website-bumdes\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 F:\website-bumdes\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 F:\website-bumdes\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 F:\website-bumdes\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 F:\website-bumdes\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 F:\website-bumdes\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 F:\website-bumdes\app\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll()
+#6 F:\website-bumdes\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 F:\website-bumdes\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 F:\website-bumdes\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 F:\website-bumdes\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 F:\website-bumdes\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 F:\website-bumdes\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 F:\website-bumdes\system\rewrite.php(44): require_once('F:\\website-bumd...')
+#13 {main}
+CRITICAL - 2026-01-09 11:55:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_produk`
+ORDER BY `id_produk` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\website-bumdes\\public\\index.php')
